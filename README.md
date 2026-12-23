@@ -4,6 +4,10 @@ A Streamlit dashboard analysing how 1,696 Auckland restaurant branches split the
 
 **Live dashboard:** https://auckland-channel-mix.streamlit.app
 
+**Built with:** Python, pandas, Plotly, Streamlit
+
+**Dataset:** SkyCity Auckland Restaurants & Bars (1,696 branches, one monthly snapshot)
+
 ## Key findings
 
 - Delivery is about 82% of orders; Uber Eats alone is 39.6%.
